@@ -17,7 +17,7 @@ const VERSION = bytes.pack(chainId, msgVersion);
 
 // Populate the wallet with an account
 const privateKey =
-  '3375F915F3F9AE35E6B301B7670F53AD1A5BE15D8221EC7FD5E503F21D3450C8';
+  'deb5c896228f8515146aa16f94a558ba14e52d8496b4b267b2d59cd9036f39a6';
 
 zilliqa.wallet.addByPrivateKey(privateKey);
 
