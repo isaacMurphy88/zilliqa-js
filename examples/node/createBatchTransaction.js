@@ -65,11 +65,10 @@ async function testBatchTransaction() {
     // send the batch transaction sequentially
     const batchResult = await zilliqa.blockchain.createBatchTransaction(txList);
 
-    console.log('Transactions created:...');
+    console.log('Transactions created:...\n');
     for (const confirmedTx of batchResult) {
       console.log('The transaction id is: %o', confirmedTx.id);
-      console.log(`The transaction status is:`);
-      console.log(confirmedTx.receipt);
+      console.log(`The transaction status is: %o\n`, confirmedTx.receipt);
     }
   } catch (err) {
     console.error(err);
